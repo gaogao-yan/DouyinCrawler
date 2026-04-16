@@ -1,0 +1,64 @@
+#douyin-modal-collector {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  width: 380px;
+  max-width: 90vw;
+  max-height: 80vh;
+  background: #f7f8fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  z-index: 9999999999;
+  font-family: system-ui;
+  padding: 14px;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+#douyin-modal-collector .title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+#douyin-modal-collector .tip {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+#douyin-modal-collector .bar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+#douyin-modal-collector button {
+  padding: 6px 10px;
+  background: #0099ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  flex: 1;
+}
+
+#douyin-modal-collector button.gray { background: #6c757d; }
+#douyin-modal-collector button.green { background: #28a745; }
+
+#douyin-modal-collector .item {
+  background: white;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#douyin-modal-collector .url {
+  font-size: 12px;
+  color: #333;
+  word-break: break-all;
+  flex: 1;
+}
