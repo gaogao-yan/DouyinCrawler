@@ -1,11 +1,16 @@
 {
   "manifest_version": 3,
-  "name": "抖音 modal_id 收集器（旁栏体验版）",
+  "name": "抖音 modal_id 收集器",
   "version": "1.0",
-  "permissions": ["activeTab", "scripting"],
-  "host_permissions": ["*://www.douyin.com/*"],
-  "background": {
-    "service_worker": "background.js"
+  "description": "自动收集并导出抖音 modal_id",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html"
   },
-  "action": {}
+  "content_scripts": [
+    {
+      "matches": ["https://www.douyin.com/*"],
+      "js": ["content.js"]
+    }
+  ]
 }
